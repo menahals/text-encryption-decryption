@@ -1,4 +1,4 @@
-# TextEncryption
+# Text Encryption and Decryption
 
 A simple **Java console-based application** implementing classical cryptography techniques, including **Caesar Cipher** and **Rail-Fence Cipher**.  
 This program demonstrates both **encryption** and **decryption**, with a user-friendly looping menu system.
@@ -29,12 +29,12 @@ This program demonstrates both **encryption** and **decryption**, with a user-fr
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/menahals/TextEncryption.git
+git clone https://github.com/menahals/text-encryption-decryption.git
 ```
 
 2. Navigate to the project folder:
 ```bash
-cd TextEncryption
+cd text-encryption-decryption
 ```
 
 3. Compile the program:
